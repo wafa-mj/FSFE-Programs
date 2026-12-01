@@ -1,0 +1,14 @@
+<html>
+    <body>
+        <script>
+            let numbers=[1,2,3,4,5];
+            document.write("Original values are " +numbers+ "<br><br>");
+            let n1=numbers.map(a=> a+90);
+            document.write("Map values are " +n1+ "<br><br>");
+            let n2=numbers.filter(a=> a>0);
+            document.write("Filter values are " +n2+ "<br><br>");
+            let n3=numbers.reduce((acc, a)=> acc*a,900);
+            document.write("Reduced values are " +n3+ "<br><br>");
+        </script>
+    </body>
+</html>

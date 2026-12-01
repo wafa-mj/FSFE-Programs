@@ -1,0 +1,14 @@
+<body>
+    <script>
+        let username = prompt("Enter your name");
+        const student = {
+            name:username,
+            greetings:function()
+                {
+                    return "<br>(In function) My name is "+ this.name;
+                }
+            };
+            document.write("<br><br> Name is : "+student.name);
+            document.write(student.greetings());
+    </script>
+</body>
