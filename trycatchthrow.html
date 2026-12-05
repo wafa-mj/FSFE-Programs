@@ -1,0 +1,14 @@
+<script>
+    function checkage(age) {
+        if (age < 16) {
+            throw "YOU ARE UNDER AGE";
+        }
+        return "ACESS GRANTED";
+    }
+    try {
+        let result = checkage(20);
+        document.write(result);
+    } catch (error) {
+        document.write("ERROR :", error);
+    }
+</script>
